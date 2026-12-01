@@ -1,0 +1,20 @@
+{
+  "name": "pynacl",
+  "package": "pynacl",
+  "version": "1.0.0",
+  "title": "مكتبة pynacl — تشفير NaCl للغة APL",
+  "description": "تشفير NaCl. كلمات عربية للغة APL تلف حزمة nacl.",
+  "entry": "pynacl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pynacl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pynacl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pynacl"
+}

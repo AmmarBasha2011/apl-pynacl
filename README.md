@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة pynacl للغة APL
 
 تشفير NaCl. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nacl`.
